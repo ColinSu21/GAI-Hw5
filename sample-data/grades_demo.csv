@@ -1,0 +1,12 @@
+student_id,name,assignment,score,section
+1001,Alice,HW1,95,A
+1002,Bob,HW1,88,A
+1003,Carol,HW1,101,B
+1004,David,HW1,,B
+1005,Eva,HW1,absent,A
+1002,Bob,HW2,91,A
+1006,Frank,HW1,-5,C
+1007,Grace,HW1,74,C
+1008,Hank,HW1,73,C
+1009,Ivy,HW1,72,C
+1010,John,HW1,20,C
