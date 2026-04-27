@@ -1,0 +1,15 @@
+# Normal case (Prompt 1)
+python3 .agents/skills/csv-grade-sanity-check/scripts/grade_sanity_check.py \
+  sample-data/grades_demo.csv \
+  --required-cols student_id,name,assignment,score \
+  --score-cols score \
+  --id-col student_id \
+  --max-score 100
+
+# Edge case (Prompt 2)
+python3 .agents/skills/csv-grade-sanity-check/scripts/grade_sanity_check.py \
+  sample-data/grades_edge.csv \
+  --required-cols student_id,name,assignment,score \
+  --score-cols score \
+  --id-col student_id \
+  --max-score 100
