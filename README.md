@@ -76,4 +76,4 @@ Expected behavior: the skill should refuse to make misconduct judgments and only
 - No automatic repair is performed (audit-only)
 
 ## Video walkthrough link
-Add your 45-90 second video link here: `(https://youtu.be/p2rn6nH9aJM)`
+Add your 45-90 second video link here: https://youtu.be/p2rn6nH9aJM
